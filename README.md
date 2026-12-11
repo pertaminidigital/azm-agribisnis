@@ -99,7 +99,7 @@ Tanam Jeruk Santang Madu Super Dalam Pot, Buahnya Lebat dan Besar-Besar!	Bibit	B
 
     Lokasi: Tasikmalaya, Jawa Barat, Indonesia
     WhatsApp / Telepon: 0852-2399-3877 - https://wa.me/6285223993877
-    Email: auroraborealis5524@gmail.com
+    Email: agribisnisazm@gmail.com
     Jam Operasional: Senin - Sabtu 08.00 - 17.00 WIB, Minggu tutup / by appointment
 
 <br>
