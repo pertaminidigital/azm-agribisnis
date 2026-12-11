@@ -10,7 +10,7 @@
 
     🌐 Blog: https://azm-agribisnis.blogspot.com
     💬 WhatsApp: https://wa.me/6285223993877
-    📧 Email: auroraborealis5524@gmail.com
+    📧 Email: agribisnis4@gmail.com
 
 <br>
 
